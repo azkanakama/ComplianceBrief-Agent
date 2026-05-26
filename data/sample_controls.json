@@ -1,0 +1,27 @@
+[
+  {
+    "id": "AC-2",
+    "family": "Access Control",
+    "desc": "Account management"
+  },
+  {
+    "id": "AC-6",
+    "family": "Access Control",
+    "desc": "Least privilege"
+  },
+  {
+    "id": "SC-13",
+    "family": "System and Communications Protection",
+    "desc": "Cryptographic protection"
+  },
+  {
+    "id": "IR-3",
+    "family": "Incident Response",
+    "desc": "Incident response testing"
+  },
+  {
+    "id": "SR-3",
+    "family": "Supply Chain",
+    "desc": "Supply chain controls and processes"
+  }
+]
